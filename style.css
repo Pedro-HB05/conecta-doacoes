@@ -1,0 +1,72 @@
+body {
+  font-family: Arial;
+  background: #0b1d2a;
+}
+
+.nav-custom {
+  background: linear-gradient(90deg, #0b1d2a, #0f2f47);
+}
+
+.logo {
+  width: 40px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0b1d2a, #123b5c);
+  padding: 120px 0 80px;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero span {
+  color: #4caf50;
+}
+
+.logo-hero {
+  width: 350px;
+  filter: drop-shadow(0 0 20px #00ff88);
+}
+
+.wave {
+  position: absolute;
+  bottom: -1px;
+  width: 100%;
+  height: 100px;
+  background: white;
+  border-radius: 100% 100% 0 0;
+}
+
+.cards {
+  background: white;
+  padding: 50px 0;
+}
+
+.card-box {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card-box:hover {
+  transform: translateY(-10px);
+}
+
+.localizacao-section {
+  background: linear-gradient(135deg, #0b1d2a, #123b5c);
+  color: white;
+  padding: 60px 0;
+}
+
+input, textarea {
+  border-radius: 8px !important;
+}
+
+.footer {
+  background: linear-gradient(90deg, #4caf50, #0b1d2a);
+  color: white;
+  padding: 20px;
+}
